@@ -15,3 +15,6 @@ credentials.json
 *token*.json
 *.pem
 *.key
+
+# gridscan demo artifacts (file-backed cards and run markers)
+demo-runs/
